@@ -1,98 +1,97 @@
-OVPN-84.251.51.12-1 | Finland (FI) | 84.251.51.12:1975/tcp
-OVPN-101.53.106.99-2 | Japan (JP) | 101.53.106.99:1576/tcp
-OVPN-103.152.178.63-3 | Japan (JP) | 103.152.178.63:443/tcp
-OVPN-106.179.100.57-4 | Japan (JP) | 106.179.100.57:1421/tcp
-OVPN-106.181.1.142-5 | Japan (JP) | 106.181.1.142:1565/tcp
-OVPN-110.135.205.179-6 | Japan (JP) | 110.135.205.179:1625/tcp
-OVPN-110.67.14.151-7 | Japan (JP) | 110.67.14.151:1257/tcp
-OVPN-123.0.77.229-8 | Japan (JP) | 123.0.77.229:1613/tcp
-OVPN-123.230.2.54-9 | Japan (JP) | 123.230.2.54:1749/tcp
-OVPN-138.64.250.173-10 | Japan (JP) | 138.64.250.173:27690/udp
-OVPN-14.132.54.4-11 | Japan (JP) | 14.132.54.4:1811/tcp
-OVPN-14.193.160.186-12 | Japan (JP) | 14.193.160.186:1385/tcp
-OVPN-14.193.53.232-13 | Japan (JP) | 14.193.53.232:1932/tcp
-OVPN-153.212.175.149-14 | Japan (JP) | 153.212.175.149:995/tcp
-OVPN-203.165.114.190-15 | Japan (JP) | 203.165.114.190:1812/tcp
-OVPN-219.100.37.1-16 | Japan (JP) | 219.100.37.1:443/tcp
-OVPN-219.100.37.11-17 | Japan (JP) | 219.100.37.11:443/tcp
-OVPN-219.100.37.121-18 | Japan (JP) | 219.100.37.121:443/tcp
-OVPN-219.100.37.122-19 | Japan (JP) | 219.100.37.122:443/tcp
-OVPN-219.100.37.168-20 | Japan (JP) | 219.100.37.168:443/tcp
-OVPN-219.100.37.200-21 | Japan (JP) | 219.100.37.200:443/tcp
-OVPN-219.100.37.214-22 | Japan (JP) | 219.100.37.214:443/tcp
-OVPN-219.100.37.225-23 | Japan (JP) | 219.100.37.225:443/tcp
-OVPN-219.100.37.24-24 | Japan (JP) | 219.100.37.24:443/tcp
-OVPN-219.100.37.31-25 | Japan (JP) | 219.100.37.31:443/tcp
-OVPN-219.100.37.32-26 | Japan (JP) | 219.100.37.32:443/tcp
-OVPN-219.100.37.63-27 | Japan (JP) | 219.100.37.63:443/tcp
-OVPN-219.100.37.8-28 | Japan (JP) | 219.100.37.8:443/tcp
-OVPN-219.100.37.81-29 | Japan (JP) | 219.100.37.81:443/tcp
-OVPN-219.100.37.85-30 | Japan (JP) | 219.100.37.85:443/tcp
-OVPN-219.100.37.86-31 | Japan (JP) | 219.100.37.86:443/tcp
-OVPN-219.67.74.155-32 | Japan (JP) | 219.67.74.155:1334/udp
-OVPN-220.208.141.185-33 | Japan (JP) | 220.208.141.185:1782/tcp
-OVPN-221.49.38.126-34 | Japan (JP) | 221.49.38.126:1440/tcp
-OVPN-222.2.27.194-35 | Japan (JP) | 222.2.27.194:1907/tcp
-OVPN-42.146.135.190-36 | Japan (JP) | 42.146.135.190:995/tcp
-OVPN-58.3.236.223-37 | Japan (JP) | 58.3.236.223:1541/tcp
-OVPN-60.79.215.189-38 | Japan (JP) | 60.79.215.189:1715/tcp
-OVPN-61.245.205.8-39 | Japan (JP) | 61.245.205.8:1914/tcp
-OVPN-92.202.136.79-40 | Japan (JP) | 92.202.136.79:1195/udp
-OVPN-112.167.216.2-41 | Korea Republic of (KR) | 112.167.216.2:1694/tcp
-OVPN-112.223.241.142-42 | Korea Republic of (KR) | 112.223.241.142:1878/tcp
-OVPN-116.121.173.112-43 | Korea Republic of (KR) | 116.121.173.112:1684/tcp
-OVPN-118.36.86.149-44 | Korea Republic of (KR) | 118.36.86.149:995/tcp
-OVPN-118.43.208.143-45 | Korea Republic of (KR) | 118.43.208.143:1828/tcp
-OVPN-119.207.13.123-46 | Korea Republic of (KR) | 119.207.13.123:1845/tcp
-OVPN-121.131.101.208-47 | Korea Republic of (KR) | 121.131.101.208:995/tcp
-OVPN-121.143.118.210-48 | Korea Republic of (KR) | 121.143.118.210:995/tcp
-OVPN-121.164.37.163-49 | Korea Republic of (KR) | 121.164.37.163:1672/tcp
-OVPN-121.174.42.164-50 | Korea Republic of (KR) | 121.174.42.164:995/tcp
-OVPN-123.109.244.227-51 | Korea Republic of (KR) | 123.109.244.227:1911/tcp
-OVPN-125.134.49.9-52 | Korea Republic of (KR) | 125.134.49.9:995/tcp
-OVPN-125.142.126.250-53 | Korea Republic of (KR) | 125.142.126.250:995/tcp
-OVPN-14.32.199.89-54 | Korea Republic of (KR) | 14.32.199.89:1472/tcp
-OVPN-175.112.61.39-55 | Korea Republic of (KR) | 175.112.61.39:1751/tcp
-OVPN-175.118.79.68-56 | Korea Republic of (KR) | 175.118.79.68:1353/tcp
-OVPN-175.193.104.112-57 | Korea Republic of (KR) | 175.193.104.112:1511/tcp
-OVPN-175.194.122.20-58 | Korea Republic of (KR) | 175.194.122.20:1601/tcp
-OVPN-175.199.46.140-59 | Korea Republic of (KR) | 175.199.46.140:1500/tcp
-OVPN-175.213.14.118-60 | Korea Republic of (KR) | 175.213.14.118:1582/tcp
-OVPN-210.126.52.164-61 | Korea Republic of (KR) | 210.126.52.164:1297/tcp
-OVPN-210.90.232.111-62 | Korea Republic of (KR) | 210.90.232.111:1341/tcp
-OVPN-211.104.71.136-63 | Korea Republic of (KR) | 211.104.71.136:1814/tcp
-OVPN-211.184.14.9-64 | Korea Republic of (KR) | 211.184.14.9:1588/tcp
-OVPN-211.198.114.85-65 | Korea Republic of (KR) | 211.198.114.85:1716/tcp
-OVPN-211.200.79.121-66 | Korea Republic of (KR) | 211.200.79.121:1848/tcp
-OVPN-211.213.226.149-67 | Korea Republic of (KR) | 211.213.226.149:1598/tcp
-OVPN-211.63.34.148-68 | Korea Republic of (KR) | 211.63.34.148:1520/tcp
-OVPN-222.103.22.69-69 | Korea Republic of (KR) | 222.103.22.69:995/tcp
-OVPN-222.109.214.170-70 | Korea Republic of (KR) | 222.109.214.170:995/tcp
-OVPN-222.97.239.181-71 | Korea Republic of (KR) | 222.97.239.181:995/tcp
-OVPN-27.113.113.177-72 | Korea Republic of (KR) | 27.113.113.177:1344/tcp
-OVPN-59.15.245.216-73 | Korea Republic of (KR) | 59.15.245.216:995/tcp
-OVPN-59.15.85.149-74 | Korea Republic of (KR) | 59.15.85.149:995/tcp
-OVPN-59.25.10.200-75 | Korea Republic of (KR) | 59.25.10.200:995/tcp
-OVPN-61.254.200.207-76 | Korea Republic of (KR) | 61.254.200.207:995/tcp
-OVPN-61.98.252.143-77 | Korea Republic of (KR) | 61.98.252.143:1348/tcp
-OVPN-187.149.99.126-78 | Mexico (MX) | 187.149.99.126:992/tcp
-OVPN-217.138.212.62-79 | Romania (RO) | 217.138.212.62:443/tcp
-OVPN-109.110.57.83-80 | Russian Federation (RU) | 109.110.57.83:1285/tcp
-OVPN-193.110.136.69-81 | Russian Federation (RU) | 193.110.136.69:1902/udp
-OVPN-212.20.43.5-82 | Russian Federation (RU) | 212.20.43.5:1812/tcp
-OVPN-46.191.184.209-83 | Russian Federation (RU) | 46.191.184.209:57196/udp
-OVPN-5.143.76.80-84 | Russian Federation (RU) | 5.143.76.80:1569/tcp
-OVPN-77.35.137.200-85 | Russian Federation (RU) | 77.35.137.200:1961/tcp
-OVPN-77.82.80.225-86 | Russian Federation (RU) | 77.82.80.225:1223/tcp
-OVPN-85.172.77.56-87 | Russian Federation (RU) | 85.172.77.56:15383/udp
-OVPN-85.198.104.10-88 | Russian Federation (RU) | 85.198.104.10:8055/udp
-OVPN-95.191.248.168-89 | Russian Federation (RU) | 95.191.248.168:1313/tcp
-OVPN-140.111.148.17-90 | Taiwan (TW) | 140.111.148.17:992/tcp
-OVPN-183.88.6.2-91 | Thailand (TH) | 183.88.6.2:1319/udp
-OVPN-184.22.69.207-92 | Thailand (TH) | 184.22.69.207:1242/udp
-OVPN-184.22.69.40-93 | Thailand (TH) | 184.22.69.40:1742/udp
-OVPN-27.130.12.117-94 | Thailand (TH) | 27.130.12.117:21675/udp
-OVPN-27.130.44.200-95 | Thailand (TH) | 27.130.44.200:1754/tcp
-OVPN-45.61.128.166-96 | United States (US) | 45.61.128.166:995/tcp
-OVPN-42.116.243.50-97 | Viet Nam (VN) | 42.116.243.50:33897/udp
-OVPN-58.187.162.236-98 | Viet Nam (VN) | 58.187.162.236:1927/tcp
+OVPN-101.185.28.157-1 | Australia (AU) | 101.185.28.157:1763/tcp
+OVPN-76.69.198.213-2 | Canada (CA) | 76.69.198.213:1901/tcp
+OVPN-103.163.95.84-3 | India (IN) | 103.163.95.84:1887/tcp
+OVPN-103.152.178.63-4 | Japan (JP) | 103.152.178.63:443/tcp
+OVPN-106.159.95.188-5 | Japan (JP) | 106.159.95.188:1947/tcp
+OVPN-110.131.199.23-6 | Japan (JP) | 110.131.199.23:1404/tcp
+OVPN-113.197.44.139-7 | Japan (JP) | 113.197.44.139:1233/udp
+OVPN-114.182.70.143-8 | Japan (JP) | 114.182.70.143:1411/tcp
+OVPN-116.81.36.84-9 | Japan (JP) | 116.81.36.84:1265/tcp
+OVPN-118.104.103.185-10 | Japan (JP) | 118.104.103.185:1895/tcp
+OVPN-118.109.228.227-11 | Japan (JP) | 118.109.228.227:1797/tcp
+OVPN-118.237.132.45-12 | Japan (JP) | 118.237.132.45:1990/udp
+OVPN-121.103.202.8-13 | Japan (JP) | 121.103.202.8:1289/tcp
+OVPN-126.208.66.140-14 | Japan (JP) | 126.208.66.140:1402/tcp
+OVPN-126.221.250.49-15 | Japan (JP) | 126.221.250.49:1621/tcp
+OVPN-126.60.164.250-16 | Japan (JP) | 126.60.164.250:1522/tcp
+OVPN-126.79.105.117-17 | Japan (JP) | 126.79.105.117:1585/tcp
+OVPN-133.32.224.206-18 | Japan (JP) | 133.32.224.206:10760/udp
+OVPN-153.232.236.192-19 | Japan (JP) | 153.232.236.192:1730/tcp
+OVPN-159.28.178.62-20 | Japan (JP) | 159.28.178.62:1400/tcp
+OVPN-210.239.229.12-21 | Japan (JP) | 210.239.229.12:1854/tcp
+OVPN-219.100.37.126-22 | Japan (JP) | 219.100.37.126:443/tcp
+OVPN-219.100.37.187-23 | Japan (JP) | 219.100.37.187:443/tcp
+OVPN-219.100.37.213-24 | Japan (JP) | 219.100.37.213:443/tcp
+OVPN-219.100.37.218-25 | Japan (JP) | 219.100.37.218:443/tcp
+OVPN-219.100.37.23-26 | Japan (JP) | 219.100.37.23:443/tcp
+OVPN-219.100.37.5-27 | Japan (JP) | 219.100.37.5:443/tcp
+OVPN-219.100.37.51-28 | Japan (JP) | 219.100.37.51:443/tcp
+OVPN-219.100.37.59-29 | Japan (JP) | 219.100.37.59:443/tcp
+OVPN-219.100.37.62-30 | Japan (JP) | 219.100.37.62:443/tcp
+OVPN-219.100.37.97-31 | Japan (JP) | 219.100.37.97:443/tcp
+OVPN-219.104.137.60-32 | Japan (JP) | 219.104.137.60:22976/udp
+OVPN-220.146.109.124-33 | Japan (JP) | 220.146.109.124:1352/tcp
+OVPN-58.159.27.189-34 | Japan (JP) | 58.159.27.189:1689/udp
+OVPN-59.142.40.235-35 | Japan (JP) | 59.142.40.235:1724/tcp
+OVPN-1.221.115.162-36 | Korea Republic of (KR) | 1.221.115.162:1387/tcp
+OVPN-112.160.2.37-37 | Korea Republic of (KR) | 112.160.2.37:1570/tcp
+OVPN-112.171.53.99-38 | Korea Republic of (KR) | 112.171.53.99:1476/tcp
+OVPN-112.184.50.195-39 | Korea Republic of (KR) | 112.184.50.195:1564/udp
+OVPN-118.36.86.149-40 | Korea Republic of (KR) | 118.36.86.149:995/tcp
+OVPN-118.91.21.180-41 | Korea Republic of (KR) | 118.91.21.180:1625/tcp
+OVPN-121.143.226.228-42 | Korea Republic of (KR) | 121.143.226.228:1666/tcp
+OVPN-123.109.244.227-43 | Korea Republic of (KR) | 123.109.244.227:1911/tcp
+OVPN-124.254.160.19-44 | Korea Republic of (KR) | 124.254.160.19:1356/tcp
+OVPN-14.45.141.34-45 | Korea Republic of (KR) | 14.45.141.34:995/tcp
+OVPN-14.51.109.94-46 | Korea Republic of (KR) | 14.51.109.94:995/tcp
+OVPN-14.54.110.94-47 | Korea Republic of (KR) | 14.54.110.94:1394/tcp
+OVPN-14.54.110.94-48 | Korea Republic of (KR) | 14.54.110.94:1664/tcp
+OVPN-175.195.205.200-49 | Korea Republic of (KR) | 175.195.205.200:1645/tcp
+OVPN-175.215.33.230-50 | Korea Republic of (KR) | 175.215.33.230:1846/tcp
+OVPN-210.123.30.88-51 | Korea Republic of (KR) | 210.123.30.88:1395/tcp
+OVPN-210.91.19.57-52 | Korea Republic of (KR) | 210.91.19.57:1905/tcp
+OVPN-211.184.7.181-53 | Korea Republic of (KR) | 211.184.7.181:995/tcp
+OVPN-211.198.22.9-54 | Korea Republic of (KR) | 211.198.22.9:1984/tcp
+OVPN-211.204.109.121-55 | Korea Republic of (KR) | 211.204.109.121:995/tcp
+OVPN-211.216.167.19-56 | Korea Republic of (KR) | 211.216.167.19:1954/tcp
+OVPN-211.226.71.219-57 | Korea Republic of (KR) | 211.226.71.219:1808/tcp
+OVPN-211.38.23.246-58 | Korea Republic of (KR) | 211.38.23.246:995/tcp
+OVPN-218.151.25.147-59 | Korea Republic of (KR) | 218.151.25.147:995/tcp
+OVPN-220.77.70.149-60 | Korea Republic of (KR) | 220.77.70.149:995/tcp
+OVPN-220.86.91.202-61 | Korea Republic of (KR) | 220.86.91.202:995/tcp
+OVPN-220.87.17.244-62 | Korea Republic of (KR) | 220.87.17.244:995/tcp
+OVPN-221.156.186.158-63 | Korea Republic of (KR) | 221.156.186.158:1450/tcp
+OVPN-221.160.156.121-64 | Korea Republic of (KR) | 221.160.156.121:995/tcp
+OVPN-221.161.109.10-65 | Korea Republic of (KR) | 221.161.109.10:995/tcp
+OVPN-222.102.95.219-66 | Korea Republic of (KR) | 222.102.95.219:995/tcp
+OVPN-222.112.63.117-67 | Korea Republic of (KR) | 222.112.63.117:1212/tcp
+OVPN-222.96.65.3-68 | Korea Republic of (KR) | 222.96.65.3:995/tcp
+OVPN-39.124.91.50-69 | Korea Republic of (KR) | 39.124.91.50:1531/tcp
+OVPN-59.8.153.49-70 | Korea Republic of (KR) | 59.8.153.49:995/tcp
+OVPN-61.82.162.106-71 | Korea Republic of (KR) | 61.82.162.106:1333/tcp
+OVPN-61.85.112.69-72 | Korea Republic of (KR) | 61.85.112.69:1790/tcp
+OVPN-217.138.212.62-73 | Romania (RO) | 217.138.212.62:443/tcp
+OVPN-176.49.205.255-74 | Russian Federation (RU) | 176.49.205.255:1366/tcp
+OVPN-176.49.205.255-75 | Russian Federation (RU) | 176.49.205.255:1513/tcp
+OVPN-178.141.226.16-76 | Russian Federation (RU) | 178.141.226.16:3013/udp
+OVPN-185.124.153.203-77 | Russian Federation (RU) | 185.124.153.203:1531/tcp
+OVPN-185.61.254.234-78 | Russian Federation (RU) | 185.61.254.234:1936/tcp
+OVPN-188.0.217.200-79 | Russian Federation (RU) | 188.0.217.200:1103/udp
+OVPN-212.20.43.5-80 | Russian Federation (RU) | 212.20.43.5:1812/tcp
+OVPN-31.148.3.196-81 | Russian Federation (RU) | 31.148.3.196:1446/tcp
+OVPN-37.113.159.99-82 | Russian Federation (RU) | 37.113.159.99:995/tcp
+OVPN-5.189.196.204-83 | Russian Federation (RU) | 5.189.196.204:1283/tcp
+OVPN-84.42.76.219-84 | Russian Federation (RU) | 84.42.76.219:3280/udp
+OVPN-87.225.91.15-85 | Russian Federation (RU) | 87.225.91.15:1836/tcp
+OVPN-95.79.97.205-86 | Russian Federation (RU) | 95.79.97.205:1216/tcp
+OVPN-183.88.40.42-87 | Thailand (TH) | 183.88.40.42:1687/udp
+OVPN-223.205.89.131-88 | Thailand (TH) | 223.205.89.131:1588/tcp
+OVPN-223.205.89.131-89 | Thailand (TH) | 223.205.89.131:1248/tcp
+OVPN-27.130.209.77-90 | Thailand (TH) | 27.130.209.77:1449/udp
+OVPN-45.145.12.12-91 | United Kingdom (GB) | 45.145.12.12:36355/udp
+OVPN-104.28.254.57-92 | United States (US) | 104.28.254.57:1764/tcp
+OVPN-47.229.129.14-93 | United States (US) | 47.229.129.14:1600/tcp
+OVPN-64.44.31.151-94 | United States (US) | 64.44.31.151:992/tcp
+OVPN-65.184.124.117-95 | United States (US) | 65.184.124.117:1815/tcp
+OVPN-71.193.15.231-96 | United States (US) | 71.193.15.231:1313/udp
+OVPN-183.80.90.48-97 | Viet Nam (VN) | 183.80.90.48:1720/tcp
